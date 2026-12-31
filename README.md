@@ -1,5 +1,8 @@
 # cpuwhy
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained.** Its successor is [RustWhy](https://github.com/Ninso112/rustwhy), which combines this and other diagnostic tools in a single binary. Use `rustwhy cpu` instead of `cpuwhy`.
+
 cpuwhy is a small Linux command-line tool that explains why your CPU is busy. It samples CPU usage over a short time window, highlights top processes and system load, and summarizes whether the system is mainly CPU-bound, I/O-bound, or idle.
 
 Instead of showing just a moment-in-time snapshot (like `top` or `htop`), cpuwhy samples over a configurable time window (default 5 seconds) and provides a condensed diagnostic summary.
